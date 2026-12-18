@@ -1,0 +1,62 @@
+{
+
+  "search_windows": {
+    "front_header": [0.20, 0.085, 0.43, 0.165],
+    "back_header": [0.72, 0.030, 0.96, 0.125],
+    "front_title_band": [0.32, 0.055, 0.48, 0.105],
+    "front_omr_grid": [0.50, 0.130, 0.80, 0.270]
+  },
+  "page_classification": {
+    "gray_threshold": 180,
+    "front_title_min_dark_ratio": 0.06,
+    "back_title_max_dark_ratio": 0.03,
+    "front_omr_min_dark_ratio": 0.14,
+    "back_omr_max_dark_ratio": 0.12,
+    "allow_mixed_pair_order": false
+  },
+  "localization": {
+    "dpi": 200,
+    "line_gray_threshold": 180,
+    "min_line_width_frac": 0.055,
+    "max_line_width_frac": 0.125,
+    "min_line_gap_frac": 0.015,
+    "max_line_gap_frac": 0.032,
+    "max_line_x_misalign_frac": 0.035,
+    "qr_min_col_dark_ratio": 0.25,
+    "qr_min_run_width_frac": 0.0035,
+    "qr_safe_margin_frac": 0.015,
+    "colon_min_clearance_frac": 0.0015,
+    "front_crop_pad": {
+      "top_gap_frac": 0.05,
+      "bottom_gap_frac": 0.04,
+      "right_extra_line_w_frac": 0.12
+    },
+    "back_check_pad": {
+      "top_gap_frac": 0.10,
+      "bottom_gap_frac": 0.10,
+      "left_line_w_frac": 0.04,
+      "right_line_w_frac": 0.04
+    },
+    "back_paste_pad": {
+      "top_gap_frac": 0.05,
+      "bottom_gap_frac": 0.04,
+      "right_extra_line_w_frac": 0.12
+    }
+  },
+  "detection": {
+    "gray_threshold": 180,
+    "back_blank_max_dark_ratio": 0.015,
+    "front_blank_warn_max_dark_ratio": 0.01
+  },
+  "rendering": {
+    "use_native_jpeg": true,
+    "fallback_dpi": 200,
+    "bg_white_threshold": 215,
+    "ink_black_threshold": 110,
+    "bg_reference_level": 248
+  },
+  "overrides": {
+    "force_patch_pairs": [],
+    "force_skip_pairs": []
+  }
+}

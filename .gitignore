@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/config.json
+!/locator.py
+!/patch_answer_sheets.py
+!/build_essay_only.py
